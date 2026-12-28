@@ -1,0 +1,13 @@
+{
+  "title": "rugaeid: evidence checks for 3D palatal-rugae comparison scores in identification",
+  "upload_type": "software",
+  "description": "Python library and open analyses for similarity scores of 3D palatal-rugae comparison used in forensic identification. From published top-k ranking tables it gives the rank-1 rate, the gap between true match and best non-match, and the range of pooled AUROC values compatible with the table; a censored non-match tail model with a random query effect and a joint true-match model gives expected rank-1 rates for larger ante-mortem databases, open-set false-positive and detection rates and thresholds, and per-comparison score-based likelihood ratios, with a query-level bootstrap. A full-matrix evaluator gives CMC, pooled and per-query AUROC, open-set rates, PAV-calibrated likelihood ratios and Cllr. Applied to the published Tables 1-2 of Kofod Petersen, Villesen and Staun Larsen, Front Radiol 2025. No scans or personal data. Research and education use only; not a forensic identification system or medical device.",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "affiliation": "Decadentry", "orcid": "0009-0007-8481-0498"}
+  ],
+  "keywords": ["forensic odontology", "palatal rugae", "disaster victim identification", "likelihood ratio", "open-set identification", "biometrics", "intraoral scan"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.3389/fradi.2025.1638294", "relation": "references", "resource_type": "publication-article"}
+  ]
+}
