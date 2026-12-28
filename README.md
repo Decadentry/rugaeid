@@ -1,7 +1,7 @@
 # rugaeid
 
 [![tests](https://github.com/Decadentry/rugaeid/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/rugaeid/actions/workflows/tests.yml)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.PLACEHOLDER.svg)](https://doi.org/10.5281/zenodo.PLACEHOLDER)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25727650.svg)](https://doi.org/10.5281/zenodo.25727650)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 
@@ -155,11 +155,15 @@ validation studies, and transparent reporting. Not for identification decisions.
 
 ## How to cite
 
-Please cite the software (DOI above, see `CITATION.cff`) and the source paper:
+Please cite the software and the source paper:
+
+Boustani Hezarani H. rugaeid: evidence checks for 3D palatal-rugae comparison scores in identification
+(v1.0.0). Decadentry; 2026. doi:10.5281/zenodo.25727650 (all versions: 10.5281/zenodo.25727649)
+
 Kofod Petersen A, Villesen P, Staun Larsen L. The oral fingerprint: rapid 3D comparison of palatal
 rugae for forensic identification. Front Radiol. 2025;5:1638294. doi:10.3389/fradi.2025.1638294
 
-Technical note: `docs/technical_note.pdf`.
+Technical note: `docs/technical_note.pdf`, also on Zenodo: [doi:10.5281/zenodo.25727688](https://doi.org/10.5281/zenodo.25727688).
 
 ## Reproduce
 

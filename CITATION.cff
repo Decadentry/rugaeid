@@ -9,6 +9,17 @@ authors:
     orcid: "https://orcid.org/0009-0007-8481-0498"
     affiliation: "Decadentry"
 version: "1.0.0"
+doi: "10.5281/zenodo.25727650"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25727650"
+    description: "Version 1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25727649"
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: "10.5281/zenodo.25727688"
+    description: "Technical note"
 date-released: "2026-12-28"
 license: MIT
 repository-code: "https://github.com/Decadentry/rugaeid"
